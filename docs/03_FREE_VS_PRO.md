@@ -5,7 +5,7 @@ Due plugin, due repository, due pacchetti. Non un flag.
 | | FREE | PRO |
 |---|---|---|
 | Slug | `oxysuppliers-for-woocommerce` | `oxysuppliers-for-woocommerce-pro` |
-| Repo | MorfeoIT, privato oggi, **pubblico al rilascio** | MorfeoIT, **privato sempre** |
+| Repo | MorfeoIT, pubblico | MorfeoIT, **privato sempre** |
 | Distribuzione | WordPress.org | appstore3000 |
 | Namespace | `Oxysoft\OxySuppliers` | `Oxysoft\OxySuppliersPro` |
 

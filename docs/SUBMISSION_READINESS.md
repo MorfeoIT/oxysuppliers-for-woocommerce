@@ -2,8 +2,7 @@
 
 **Versione:** 0.1.0
 **Valutato il:** 14 agosto 2026
-**Provato su:** WordPress 7.0.4, WooCommerce 11.0.1, PHP 8.3.33, sul banco
-`https://test.44123.it/oxysuppliers`
+**Provato su:** WordPress 7.0.4, WooCommerce 11.0.1, PHP 8.3.33, sul banco di prova
 **Verdetto:** il codice è pronto da mandare. **Una cosa non lo è, e non è
 codice:** la decisione sul prefisso `Oxy-`. Vedi §7.
 

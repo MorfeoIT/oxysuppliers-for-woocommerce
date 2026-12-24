@@ -12,8 +12,8 @@ Coprono `Domain` e `Engine`: arrotondamento a minimo/multiplo/confezione,
 formula del fabbisogno, valuta e denaro, macchina a stati del PO, calcolo dei
 totali di riga, residui.
 
-Girano su PHP 8.1→8.4 in GitHub Actions e in locale (PHP 8.3 in
-`C:\Users\manol\tools\php83`, già nel PATH utente).
+Girano su PHP 8.1→8.4 in GitHub Actions e in locale con
+PHP 8.3.
 
 ## 2. Integration — dentro un WordPress vero
 
@@ -39,8 +39,7 @@ tabella a ogni esecuzione. In CI è un container di servizio.
 
 ## 3. Banco di prova — un negozio vero
 
-`https://test.44123.it/oxysuppliers` sul server Hestia `ph.oxysoft.it`, database
-dedicato creato con `v-add-database`, WP_DEBUG con log su file, `plugin-check`
+Un'installazione dedicata su un server di prova, con un database suo, WP_DEBUG con log su file, `plugin-check`
 attivo.
 
 WordPress pulito **più WooCommerce e nient'altro**: un banco di prova esiste per

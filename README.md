@@ -26,13 +26,14 @@ di progetto.
 ## Famiglia
 
 Fa parte di **OxyWP** insieme a OxyProfit, OxyArea, OxyWait e Easy Mobile
-Product Upload. Nessun dominio dedicato: la pagina prodotto vive su
-`oxywp.com/plugins/oxysuppliers-for-woocommerce/`.
+Product Upload. La pagina del prodotto è su
+[oxywp.com](https://oxywp.com/plugins/oxysuppliers-for-woocommerce/).
 
 Due plugin separati, due repository:
 
-- `oxysuppliers-for-woocommerce` — FREE, privato oggi, **pubblico al rilascio**;
-- `oxysuppliers-for-woocommerce-pro` — PRO, privato sempre.
+- `oxysuppliers-for-woocommerce` — il plugin gratuito, in questo repository;
+- `oxysuppliers-for-woocommerce-pro` — l'add-on a pagamento, in un repository
+  privato.
 
 Nel FREE non deve esistere codice PRO dormiente sbloccato da una licenza: è la
 linea guida 5 di WordPress.org sul trialware.
@@ -53,31 +54,10 @@ linea guida 5 di WordPress.org sul trialware.
 
 ## Stato
 
-**13/08/2026 — Sprint 1, 2, 3 e 4 chiusi**, verdi in CI e provati su un negozio
-vero.
-
-| | |
-|---|---|
-| Sprint 1 | fondamenta, otto tabelle, capability, anagrafica fornitori, audit log |
-| Sprint 2 | listini prodotto-fornitore, arrotondamento delle quantità, fornitore preferenziale, pannello sulla scheda prodotto |
-| Sprint 3 | schermata dei fabbisogni, vendite 7/30/90, merce in arrivo, esportazione CSV |
-| Sprint 4 | ordini fornitore, numerazione unica, macchina a stati, proposte raggruppate per fornitore |
-| Sprint 5 | PDF dell'ordine con template sovrascrivibile, invio al fornitore, storia dell'ordine |
-| Sprint 6 | ricezioni totali, parziali e per riga; quattro difese contro la doppia ricezione; annullamento come movimento inverso |
-| Prove | 89 unit su PHP 8.1→8.4, 74 dentro WordPress 7.0.4, 93 via HTTP, 115 sul negozio seminato |
-| Qualità | PHPCS, PHPStan livello 8 e Plugin Check puliti |
-| Pacchetto | ~11 MB, di cui 8 sono Dompdf e i suoi font |
-
-Due numeri che vale la pena tenere d'occhio: la schermata dei fabbisogni costa
-**sette query, che siano cinque righe o duecento**, e due ordini salvati nello
-stesso istante ottengono **due numeri diversi**, perché a deciderlo è l'indice
-unico e non un contatore.
-
-Banco di prova: <https://test.44123.it/oxysuppliers> (WooCommerce 11, HPOS
-attivo). Deploy con `scripts\deploy-test-site.ps1`.
-
-Prossimo passo: Sprint 7 (merce in arrivo sul prodotto, report, REST, import CSV)
-e Sprint 8 (prontezza al rilascio).
+Lo sviluppo del plugin gratuito è completo; quello che è cambiato, versione per
+versione, sta nel [`CHANGELOG.md`](CHANGELOG.md). A ogni push girano in GitHub
+Actions gli standard di codice, PHPStan a livello 8, le prove unitarie, quelle
+dentro WordPress e la costruzione del pacchetto.
 
 ## Come si costruisce il pacchetto
 

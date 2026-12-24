@@ -214,7 +214,7 @@ is defended four times over, in this order:
 - 51 unit tests, 35 checks inside WordPress, 50 checks driving the admin screens
   over HTTP on the test bench, plus 21 that drive the product panel the way the
   product screen does.
-- Test bench at test.44123.it/oxysuppliers: WordPress 7.0.4, WooCommerce 11,
+- Test bench: WordPress 7.0.4, WooCommerce 11,
   HPOS on, seeded with a small but real shop. `scripts/deploy-test-site.ps1`,
   `scripts/verify-http.sh` and `scripts/verify-product-panel.php`.
 
@@ -236,5 +236,5 @@ is defended four times over, in this order:
   storage), PHPCS clean, PHPStan at level 8 clean, CI on GitHub Actions
   including a job that builds the package and inspects it.
 - Tested against WordPress 7.0 and WooCommerce 11: the integration suite runs on
-  it in CI, and the test bench at test.44123.it/oxysuppliers runs 7.0.4 with
+  it in CI, and the test bench runs 7.0.4 with
   HPOS on, where 41 checks drive the admin screens over HTTP.
