@@ -20,8 +20,7 @@ use Oxysoft\OxySuppliers\Domain\RequirementContext;
  * quietly disagree with the first about anything except the number it was asked
  * for.
  *
- * See docs/03_FREE_VS_PRO.md, rule 1: the pro plugin contains a provider, not a
- * copy of the formula.
+ * The pro plugin contains a provider, not a copy of the formula.
  */
 interface RequirementStrategy {
 

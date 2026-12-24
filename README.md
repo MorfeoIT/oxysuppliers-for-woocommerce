@@ -19,9 +19,7 @@ quantità?**
 | Lingua del codice e delle stringhe | inglese; l'italiano è una traduzione (`languages/`) |
 
 **Mai `oxy_`**: è troppo corto, si confonde con l'ecosistema Oxygen Builder e
-collide con gli altri plugin della famiglia. La specifica originale
-(`docs/00_SPEC_ORIGINALE.md`) usa `oxy_`: è stata corretta ovunque nei documenti
-di progetto.
+collide con gli altri plugin della famiglia.
 
 ## Famiglia
 
@@ -42,15 +40,11 @@ linea guida 5 di WordPress.org sul trialware.
 
 | File | Cosa contiene |
 |---|---|
-| `docs/00_SPEC_ORIGINALE.md` | la specifica di partenza, com'è arrivata |
-| `docs/00_NAMING_CLEARANCE.md` | verifica del nome e rischio marchio |
 | `docs/01_ARCHITETTURA.md` | strati, dipendenze, regole di scrittura |
 | `docs/02_MODELLO_DATI.md` | tabelle, indici, migrazioni |
-| `docs/03_FREE_VS_PRO.md` | confine commerciale e tecnico fra i due plugin |
 | `docs/04_SICUREZZA.md` | capability, nonce, race condition, integrità stock |
 | `docs/05_INTEGRAZIONE_OXYPROFIT.md` | come il costo arriva a OxyProfit |
 | `docs/06_PIANO_TEST.md` | banco di prova e cosa si prova dove |
-| `docs/07_PIANO_SPRINT.md` | gli otto sprint e i criteri di uscita |
 
 ## Stato
 

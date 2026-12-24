@@ -53,8 +53,8 @@ hook.
 `RequirementStrategy` risponde a **una** domanda: quante unità mancano.
 L'arrotondamento ai termini del fornitore e lo stato della riga stanno in
 `RequirementCalculator`, fuori dalla strategia. È questo che rende vera la
-regola 1 di `03_FREE_VS_PRO.md` — il Pro sostituisce un numero, non porta con sé
-una seconda copia delle formule che potrebbe smettere di andare d'accordo con la
+regola che ci siamo dati — il Pro sostituisce un numero, non porta con sé una
+seconda copia delle formule che potrebbe smettere di andare d'accordo con la
 prima.
 
 Il gratuito è `TargetStockStrategy`: `obiettivo − disponibile − in arrivo`.

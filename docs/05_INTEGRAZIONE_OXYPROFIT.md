@@ -35,7 +35,8 @@ gonfia il profitto.
 
 ## Come si aggancia, senza dipendere
 
-Vale la regola 3 di `03_FREE_VS_PRO.md`, qui a maggior ragione perché parliamo
+La classe che implementa un'interfaccia altrui si carica solo dopo aver
+controllato che quell'interfaccia esista: qui a maggior ragione, perché parliamo
 di **un altro prodotto, che il cliente può non avere comprato**.
 
 ```php

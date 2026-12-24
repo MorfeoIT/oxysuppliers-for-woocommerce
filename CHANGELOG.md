@@ -39,8 +39,7 @@ for.
   cannot drift from what the plugin does.
 - `scripts/bench-seed.php` builds the same believable shop every time: three
   suppliers, a price list, an order in transit, one part-delivered and one late.
-- `docs/SUBMISSION_READINESS.md` says what is ready, what was checked and how,
-  and what is not.
+- A readiness report: what is ready, what was checked and how, and what is not.
 
 ### Sprint 7 — goods on the way, what things cost, and the world outside (13/08/2026)
 
