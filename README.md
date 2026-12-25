@@ -7,6 +7,16 @@ fornitore, ricezione merce e aggiornamento di stock e costi.
 Risponde a una domanda sola: **cosa devo ordinare, a quale fornitore e in quale
 quantità?**
 
+*Suppliers, reorder suggestions, purchase orders and goods receipts inside WooCommerce.*
+
+![Che cosa riordinare: cosa sta finendo, chi lo vende, quanto comprarne e cosa è già in arrivo](.wordpress-org/screenshot-1.png)
+
+| Un ordine al fornitore | La merce che arriva |
+|---|---|
+| ![Le righe dell'ordine, con i codici del fornitore](.wordpress-org/screenshot-3.png) | ![Ricezione, anche una parte alla volta](.wordpress-org/screenshot-4.png) |
+
+Zip da installare: [Releases](https://github.com/MorfeoIT/oxysuppliers-for-woocommerce/releases/latest). WordPress 6.5+, WooCommerce 9.0+, PHP 8.1+.
+
 ## Identità tecnica (bloccata)
 
 | | |
