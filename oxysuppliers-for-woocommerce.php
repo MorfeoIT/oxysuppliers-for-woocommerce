@@ -2,8 +2,9 @@
 /**
  * Plugin Name:       OxySuppliers – Suppliers & Purchase Orders for WooCommerce
  * Plugin URI:        https://oxywp.com/plugins/oxysuppliers-for-woocommerce/
+ * Update URI:        https://oxywp.com/plugins/oxysuppliers-for-woocommerce/
  * Description:       Know what to reorder, from which supplier and how much. Suppliers, purchase orders, goods receipts and stock updates, inside WooCommerce.
- * Version:           0.1.2
+ * Version:           0.1.3
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Requires Plugins:  woocommerce
@@ -14,7 +15,7 @@
  * Text Domain:       oxysuppliers-for-woocommerce
  * Domain Path:       /languages
  * WC requires at least: 9.0
- * WC tested up to:   11.0
+ * WC tested up to:   11.4
  *
  * @package Oxysoft\OxySuppliers
  */
@@ -27,7 +28,17 @@ use Automattic\WooCommerce\Utilities\FeaturesUtil;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSION     = '0.1.2';
+// Updates come from the product site, because this plugin is not in the
+// WordPress.org directory. The file is left out of a build made for the
+// directory, where updating from anywhere else is not allowed. It is loaded
+// before everything else and whatever the requirements below say: a site
+// this version cannot run on is exactly the one that needs the next.
+if ( is_readable( __DIR__ . '/self-update.php' ) ) {
+	require_once __DIR__ . '/self-update.php';
+	SelfUpdate\register();
+}
+
+const VERSION     = '0.1.3';
 const PLUGIN_FILE = __FILE__;
 const MIN_PHP     = '8.1';
 const MIN_WC      = '9.0';
@@ -197,5 +208,25 @@ function bootstrap(): void {
 	do_action( 'oxysuppliers_init' );
 }
 add_action( 'plugins_loaded', __NAMESPACE__ . '\\bootstrap', 20 );
+
+/**
+ * Load the translations shipped inside the plugin.
+ *
+ * WordPress has loaded translations by itself since 4.6, but only the ones it
+ * downloads from the directory. The `languages` folder a plugin carries with it
+ * is found automatically from 6.7 only: on 6.5 and 6.6, which this plugin
+ * supports, nobody opens the bundled file and the plugin stays in English
+ * without a word of complaint.
+ *
+ * On `init`, and before anything registers there with translated labels:
+ * asking earlier is what produces the "loaded too early" notice since 6.7.
+ *
+ * @return void
+ */
+function load_translations(): void {
+	// phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound -- Needed below WordPress 6.7 for the files in the package; see above.
+	load_plugin_textdomain( 'oxysuppliers-for-woocommerce', false, dirname( plugin_basename( PLUGIN_FILE ) ) . '/languages' );
+}
+add_action( 'init', __NAMESPACE__ . '\\load_translations', -1 );
 
 register_activation_hook( __FILE__, array( Plugin::class, 'activate' ) );

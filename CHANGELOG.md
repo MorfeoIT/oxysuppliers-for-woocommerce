@@ -5,6 +5,21 @@ oxywp.com is generated from `readme.txt`, which follows this file.
 
 ## [Unreleased]
 
+### 0.1.3 — updates from oxywp.com, and the PDF engine back in the box (31/12/2026)
+
+**`self-update.php`: updates from oxywp.com.** The `Update URI` header hands the question to `update_plugins_oxywp.com`, and takes the plugin out of what WordPress asks WordPress.org. The file is generated from the family template (sito-oxysoft, `strumenti/aggiornatore-plugin/`): edit the template, never the copy. A build for the directory leaves the file and the header out.
+
+**The 0.1.2 zip on the sites had no `vendor/`.** It had been made with a bare
+`git archive` instead of `scripts/build-package.sh`, so Dompdf was not in it and the
+purchase order PDF could not be produced. The CI package job was right all along; the
+file that was published was not the one it builds. The site-side tool that writes the
+update manifest now refuses a zip without `vendor/autoload.php`.
+
+masterminds/html5 2.10.1 → 2.15.1 (dependency of dompdf): `composer audit --locked
+--no-dev` is clean again. `load_plugin_textdomain()` on `init`, needed below
+WordPress 6.7 for the bundled language files. Tested up to WordPress 7.2,
+WooCommerce 11.4.
+
 ### 0.1.1 — the dates were already there (16/08/2026)
 
 Extension API **1.4**: `PurchaseOrderRepository::delivery_performance()` returns

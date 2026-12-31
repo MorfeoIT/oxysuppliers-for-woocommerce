@@ -129,6 +129,10 @@ jobs:
           grep -qx 'readme.txt' /tmp/files.txt
           grep -qx 'oxysuppliers-for-woocommerce.php' /tmp/files.txt
 
+          # The file that tells a site a newer version exists: the plugin is not
+          # in the WordPress.org directory, so without it nobody is offered one.
+          grep -qx 'self-update.php' /tmp/files.txt
+
           # The one runtime dependency has to be in the box: without it the PDF
           # is a fatal error on somebody else's site.
           grep -qx 'vendor/autoload.php' /tmp/files.txt

@@ -6,6 +6,7 @@
     <file>integrations</file>
     <file>templates</file>
     <file>oxysuppliers-for-woocommerce.php</file>
+    <file>self-update.php</file>
     <file>uninstall.php</file>
 
     <exclude-pattern>*/vendor/*</exclude-pattern>
