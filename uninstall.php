@@ -33,6 +33,11 @@ require_once __DIR__ . '/src/Support/Settings.php';
 function oxysuppliers_uninstall_site(): void {
 	global $wpdb;
 
+	// What the update check remembers of the product site's last answer. It
+	// expires by itself; it is removed here so that nothing of the plugin is left,
+	// whatever the shop chose to keep.
+	delete_transient( 'oxysuppliers_self_update' );
+
 	if ( true !== Settings::get( 'delete_data_on_uninstall' ) ) {
 		return;
 	}
